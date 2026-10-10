@@ -240,7 +240,7 @@
  .faq-question {
  padding: 1.5rem;
  font-weight: bold;
- cursor: pointer;
+ cursor: default;
  display: flex;
  justify-content: space-between;
  align-items: center;
@@ -248,7 +248,7 @@
  }
 
  .faq-question::after {
- content: '+';
+ content: '';
  font-size: 1.5rem;
  color: var(--color-accent);
  }
@@ -257,7 +257,7 @@
  padding: 0 1.5rem 1.5rem 1.5rem;
  color: var(--color-text-sub);
  font-size: 0.95rem;
- display: none; /* JS 토글용 */
+ display: block; /* 실제 토글 코드가 없어 기본 답변 표시 */
  }
  
  .faq-item:hover .faq-answer {
